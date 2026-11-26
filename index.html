@@ -221,6 +221,10 @@
     font-weight: 500;
   }
 
+  .photo-fig { margin: 0; }
+  .photo-fig figcaption { margin-top: 0.75rem; font-size: 0.875rem; color: var(--muted); max-width: 36ch; }
+  .photo img { width: 100%; height: 100%; object-fit: cover; display: block; border-radius: 28px; }
+
   .facts {
     margin: 2.5rem 0 0;
     display: grid;
@@ -438,7 +442,12 @@
           <div><dt>Форматы</dt><dd>Онлайн и очно, русский и английский</dd></div>
         </dl>
       </div>
-      <div class="photo reveal" role="img" aria-label="Портрет психолога">МИ</div>
+      <figure class="photo-fig reveal">
+        <div class="photo">
+          <img src="media/portrait.jpg" alt="Психолог сидит в кресле и делает записи во время разговора" loading="lazy">
+        </div>
+        <figcaption>Фото: стоковое изображение (бесплатная лицензия). Это не реальный психолог, в демо показан пример оформления.</figcaption>
+      </figure>
     </div>
   </section>
 
